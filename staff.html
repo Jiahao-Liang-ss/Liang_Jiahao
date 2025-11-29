@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+
+
+    <title>Our Staff</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById("mobile-menu");
+            if (nav.style.display === "block") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "block";
+            }
+        }
+    </script>
+</head>
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <div class="staff">
+
+            <div class="staff-info">
+                <img src="Staff2/Staff/Dr. Johanna Grey .png" alt="Dr. Johanna Grey">
+                <h2>Dr. Johanna Grey (DDS, Orthodontics)</h2>
+                <p>Johanna embarked on her dental career after graduating from a distinguished institution.
+                    Her focus on orthodontic excellence has shaped her journey, bringing valuable experience to our team.</p>
+            </div>
+
+            <div class="staff-info">
+                <img src="Staff2/Staff/Dr. Emily Carter.jpeg" alt="Dr. Emily Carter">
+                <h2>Dr. Emily Carter (Pediatric Dentist)</h2>
+                <p>Emily is a dedicated Pediatric Dentist who brings a gentle approach and expertise in children's
+                    dental care, ensuring young patients receive excellent treatment in a comfortable environment.</p>
+            </div>
+
+            <div class="staff-info">
+                <img src="Staff2/Staff/Dr Benedict Sloan.png" alt="Dr. Benedict Sloan">
+                <h2>Dr. Benedict Sloan (DMD)</h2>
+                <p>Our seasoned dentist Ben brings years of dedicated practice focused on ensuring the well-being
+                    of patients through high-quality dental care.</p>
+            </div>
+
+            <div class="staff-info">
+                <img src="Staff2/Staff/Richard Attam.jpeg" alt="Richard Attam">
+                <h2>Richard Attam (BDS)</h2>
+                <p>Richard is our skilled Dental Hygienist, supporting dentists and ensuring excellent oral hygiene
+                    care for every patient.</p>
+            </div>
+
+            <div class="staff-info">
+                <img src="Staff2/Staff/April Kepner.jpg" alt="April Kepner">
+                <h2>April Kepner - Receptionist</h2>
+                <p>April, our friendly receptionist, assists with appointments and enquiries, ensuring a welcoming
+                    experience for all visitors.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>33 Fantail Street, Razole, Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM | Sat-Sun: 8:30am-1pm</li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+    </footer>
+
+</div>
+</body>
+</html>
+

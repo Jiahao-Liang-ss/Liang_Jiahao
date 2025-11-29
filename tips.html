@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dental Tips</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById("mobile-menu");
+            if (nav.style.display === "block") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "block";
+            }
+        }
+    </script>
+</head>
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="dental-tips">
+            <h1>Everyday Dental Care Tips</h1>
+
+
+            <p>
+                Good daily habits are just as important as your regular dental visits. By brushing, flossing and
+                eating well, you can protect the enamel on your teeth and keep your gums healthy between check-ups.
+            </p>
+
+            <h2>Brushing and Cleaning</h2>
+
+            <div class="tips-tools">
+                <img src="Images/Toothbrush tools.jpeg" alt="Toothbrush, toothpaste, mouthwash and dental floss">
+            </div>
+
+            <ul>
+                <li>Brush your teeth twice a day for at least two minutes.</li>
+                <li>Use a soft-bristled toothbrush and fluoride toothpaste.</li>
+                <li>Gently brush along the gum line as well as the chewing surfaces.</li>
+                <li>Clean between your teeth daily with floss or interdental brushes.</li>
+                <li>Replace your toothbrush every three months or sooner if the bristles are worn.</li>
+            </ul>
+
+            <h2>Healthy Habits</h2>
+
+            <div class="tips-toothbrush-circle">
+                <img src="Images/toothbrush.jpeg" alt="Colourful toothbrushes arranged in a circle">
+            </div>
+
+            <ul>
+                <li>Limit sugary snacks and drinks, especially between meals.</li>
+                <li>Drink plenty of water to help wash away food particles.</li>
+                <li>Avoid smoking and excessive alcohol, which can damage oral tissues.</li>
+                <li>Wear a mouthguard if you play contact sports.</li>
+                <li>Visit your dentist regularly, even if nothing feels wrong.</li>
+            </ul>
+        </section>
+
+        <section id="freecheck">
+            <h1>Free Dental Check-Up Event</h1>
+
+            <p>
+                To thank our community, 100SMILES Dental Care is offering a special free dental check-up event.
+                This is a great opportunity for new patients to meet our team and have their oral health assessed.
+            </p>
+
+            <ul>
+                <li><strong>Date &amp; Time:</strong> Saturday 5th July, from 9:00 am.</li>
+                <li><strong>Location:</strong> 195 Fantail Street, Cairnville, Queensland.</li>
+                <li><strong>What is included:</strong> a basic examination, advice and a simple treatment plan if needed.</li>
+                <li><strong>How to book:</strong> call us, email us, or visit the clinic to reserve your place.</li>
+                <li>Places are limited, so bookings are essential.</li>
+            </ul>
+
+            <p>
+                Remember, regular check-ups and good home care work together to keep your smile healthy.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>33 Fantail Street, Razole , Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM  | Sat-Sun: 8:30am-1pm</li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+    </footer>
+
+</div>
+</body>
+</html>
+

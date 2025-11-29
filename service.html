@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Service</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById("mobile-menu");
+            if (nav.style.display === "block") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "block";
+            }
+        }
+    </script>
+</head>
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section id="checkup">
+            <h1>Annual Dental Check-Up</h1>
+
+            <div class="service-hero">
+                <img src="Images/service_patient_check.jpeg" alt="Dentist performing a dental check-up on a patient">
+            </div>
+
+            <p>
+                An annual dental check-up helps us detect problems early and keep your teeth and gums healthy.
+                At 100SMILES Dental Care, each visit includes a gentle, professional assessment of your mouth
+                and personalised advice for ongoing care.
+            </p>
+
+            <ul>
+                <li><strong>Comprehensive oral examination</strong> - checking teeth, gums and soft tissues.</li>
+                <li><strong>Professional cleaning</strong> - removing plaque and tartar that brushing cannot reach.</li>
+                <li><strong>Gum health assessment</strong> - looking for signs of gum disease.</li>
+                <li><strong>X-ray imaging when required</strong> - to see problems that are not visible to the eye.</li>
+                <li><strong>Personalised advice</strong> - tips on brushing, flossing and diet.</li>
+            </ul>
+        </section>
+
+
+        <section id="technology">
+            <h1>Our New Dental Technologies</h1>
+
+            <div class="technology-hero">
+                <img src="Images/tech_cad_cam_3dprinting.jpeg" alt="CAD/CAM and 3D printing dental technology">
+            </div>
+
+            <p>
+                To support our patients even better, 100SMILES Dental Care has recently invested in several
+                modern dental technologies. These tools help us work more accurately, comfortably and efficiently.
+            </p>
+
+            <table>
+                <tr>
+                    <th>Technology</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td><strong>Digital X-Rays</strong></td>
+                    <td>Provide clear images with lower radiation, helping us diagnose problems early.</td>
+                </tr>
+                <tr>
+                    <td><strong>Intraoral Cameras</strong></td>
+                    <td>Allow you to see what the dentist sees inside your mouth, improving communication.</td>
+                </tr>
+                <tr>
+                    <td><strong>Laser Dentistry</strong></td>
+                    <td>Used for precise gum treatment and decay removal with less discomfort.</td>
+                </tr>
+                <tr>
+                    <td><strong>CAD/CAM Technology</strong></td>
+                    <td>Designs and mills crowns and restorations in a single visit for a better fit.</td>
+                </tr>
+                <tr>
+                    <td><strong>3D Printing</strong></td>
+                    <td>Creates accurate models and guides to support complex treatments.</td>
+                </tr>
+                <tr>
+                    <td><strong>Teledentistry</strong></td>
+                    <td>Offers remote consultations for advice and follow-up without travel.</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>33 Fantail Street, Razole , Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM  | Sat-Sun: 8:30am-1pm</li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+    </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <title>Home Page</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="script.js"></script>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById("mobile-menu");
+            if (nav.style.display === "block") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "block";
+            }
+        }
+    </script>
+</head>
+
+
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="intro">
+            <img src="Images/introduction.jpeg" alt="Patient smiling at 100SMILES Dental Care" class="intro-img">
+            <p>
+                At 100SMILES Dental Care, we understand the diverse needs of our clients, and that's why we offer a
+                comprehensive range of dental services. From routine wellness check-ups and cleanings to dental
+                implants, orthodontics, and cosmetic dentistry, we provide a full spectrum of preventive and restorative
+                care to keep your smile healthy and beautiful. Our experienced dentists are well-equipped to handle
+                common dental issues, offering diagnostics, treatments, and surgeries when necessary. Additionally, we
+                prioritise patient education, ensuring you have the knowledge and resources to make informed decisions
+                about your dental health. Whether it's nutritional guidance, oral hygiene tips, root canal treatment or
+                emergency care, 100SMILES Dental Care is dedicated to providing services that nurture the health and
+                happiness of our clients.
+            </p>
+        </div>
+
+        <div id="announcement">
+            <img src="Images/free_checkup_banner.png" alt="Free dental check-up promotion" class="announcement-img">
+            <ul>
+                <li><a href="tips.html" class="highlight" style="text-decoration:none; color:inherit;">Free dental check-up</a>for new patients who book online through our website.*</li>
+                <li><span class="highlight">25%</span> discount on your first dental visit when you book through email.</li>
+                <li>Until April 30th, enjoy a <span class="highlight">10%</span> discount on your Annual Dental Check-Up at 100SMILES Dental Care.*</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+        <ul>
+            <li>33 Fantail Street, Razole , Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM  |Sat-Sun: 8:30am-1pm </li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+        </p>
+    </footer>
+
+</div>
+</body>
+</html>

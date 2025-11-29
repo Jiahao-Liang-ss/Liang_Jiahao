@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="script.js"></script>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById("mobile-menu");
+            if (nav.style.display === "block") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "block";
+            }
+        }
+    </script>
+</head>
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+
+        <div class="clinic-photo">
+            <img src="Images/clinic_room_modern.jpeg" alt="Dental clinic interior">
+        </div>
+
+        <p>You can reach us through the following channels:</p>
+
+        <ul>
+            <li><strong>Phone:</strong> 07 1327 5599</li>
+            <li><strong>Email:</strong> admin@100smilesdentalcare.com.au</li>
+            <li><strong>Address:</strong> 33 Fantail Street, Razole, Queensland</li>
+        </ul>
+
+        <h2>Online Booking Form</h2>
+
+        <form name="bookingForm" action="submitted.html" method="post" onsubmit="return validateBookingForm();">
+
+            <label>First Name:</label>
+            <input type="text" name="fName">
+
+            <label>Last Name:</label>
+            <input type="text" name="lName">
+
+            <label>Email:</label>
+            <input type="email" name="email">
+
+            <label>Phone Number:</label>
+            <input type="text" name="phone">
+
+            <label>Select Service:</label>
+            <select name="service">
+                <option>Dental Cleaning</option>
+                <option>Cavity Treatment</option>
+                <option>Teeth Whitening</option>
+                <option>Braces Consultation</option>
+                <option>Root Canal Treatment</option>
+            </select>
+
+            <label>Preferred Date:</label>
+            <input type="date" name="date">
+
+            <label>Preferred Time:</label>
+            <input type="time" name="time">
+
+            <label>Additional Information:</label>
+            <textarea name="message"></textarea>
+
+            <input type="submit" value="Submit Booking">
+        </form>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>33 Fantail Street, Razole, Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM | Sat-Sun: 8:30am-1pm</li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+    </footer>
+
+</div>
+</body>
+</html>
+

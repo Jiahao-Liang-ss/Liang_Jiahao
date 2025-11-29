@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Submitted</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+<div id="container">
+
+    <header>
+        <img src="Images/logo.jpeg" alt="100SMILES Dental Care logo" class="logoimg">
+
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+        <nav id="mobile-menu" class="mobile-nav" style="display:none;">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="staff.html">Our Staff</a></li>
+                <li><a href="tips.html">Dental Tips</a></li>
+                <li><a href="service.html">Service</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <script>
+            function toggleMenu() {
+                var nav = document.getElementById("mobile-menu");
+                if (nav.style.display === "block") {
+                    nav.style.display = "none";
+                } else {
+                    nav.style.display = "block";
+                }
+            }
+        </script>
+    </header>
+
+    <main>
+
+        <h1>Thank You!</h1>
+
+        <!-- Soft confirmation image -->
+        <div class="submit-image">
+            <img src="Images/happy_patient_elderly.jpeg" alt="Happy patient after dental care">
+        </div>
+
+        <p>Your booking request has been successfully submitted.</p>
+        <p>Our team will contact you soon to confirm your appointment.</p>
+
+        <a href="index.html" class="back-home">Return to Home</a>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>33 Fantail Street, Razole, Queensland</li>
+            <li>Mon-Fri: 8:30am - 6:30 PM | Sat-Sun: 8:30am-1pm</li>
+            <li><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        </ul>
+    </footer>
+
+</div>
+</body>
+</html>
+
